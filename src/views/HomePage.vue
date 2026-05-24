@@ -198,7 +198,7 @@ onMounted(() => {
   <div class="forecast-card">
 
     <div class="card-title">
-      Multi-day Forecast
+      Perkiraan Cuaca per Jam
     </div>
 
     <div
